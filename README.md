@@ -1,3 +1,5 @@
+> **This repository is no longer maintained.** We recommend you use [plasmidfinder](https://github.com/genomicepidemiology/plasmidfinder) directly.
+
 # Inctyper
 
 ## About
